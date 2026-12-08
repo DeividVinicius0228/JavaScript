@@ -1,0 +1,117 @@
+
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #10111f;
+    color: #ffffff;
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #a78bfa;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+h2 {
+    color: #60a5fa;
+    margin: 25px 0 15px;
+}
+
+/* Separadores */
+hr {
+    border: 1px solid #30334d;
+    margin: 25px 0;
+}
+
+/* Botões */
+button {
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* Campos de texto */
+input {
+    background: #1e2035;
+    color: white;
+    border: 1px solid #45496b;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+    margin: 8px 0;
+}
+
+input:focus {
+    border-color: #a78bfa;
+}
+
+/* Caixa do exercício 5 */
+.caixa {
+    background: #1e293b;
+    border: 2px solid #3b82f6;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.ativa {
+    background: #14532d;
+    border-color: #22c55e;
+}
+
+/* Listas */
+ul {
+    margin: 15px 0 15px 25px;
+}
+
+li {
+    background: #1e2035;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+}
+
+/* Resultados */
+p {
+    margin-top: 12px;
+    color: #c4b5fd;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+}
+
+form button {
+    width: fit-content;
+}
+
